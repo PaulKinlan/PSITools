@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Historical Project — No Longer Maintained (Archiving)**
+>
+> **PSITools** (Page Speed Insight tools) is a historical 2014 collection of scripts and tools for running PageSpeed Insights checks across lists of URLs and generating result tables and pages. It is no longer actively maintained and is being archived for historical reference only.
+
+---
+
 # Page Speed Insight tools
 
 A small collection of tools that I am writing to help developers monitor
